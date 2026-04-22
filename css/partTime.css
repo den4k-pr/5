@@ -1,0 +1,162 @@
+.elements-d{
+    
+}
+
+.unPrice,
+.smPrice,
+.info3,
+.items h1,
+.items span,
+.items p{
+    display: none;
+}
+
+.s1 .items{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    bottom: 0%;
+    left: 50%;
+    width: 100%;
+}
+
+.s1{
+    background-image: url(../images/fon-2.webp) !important;
+}
+
+.s1 .container{
+    padding: 0;
+}
+
+.underButtonText{
+    font-weight: 700;
+font-size: 14px;
+text-align: center;
+color: #fff;
+display: block !important;
+ position: relative;
+    bottom: -10px;
+}
+
+
+
+
+.footer{
+    background-image: url(../images/footer-2.webp);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 238px;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    justify-content: flex-end;
+    background-position: bottom;
+    padding-bottom: 30px;
+    position: fixed;
+    max-width: 430px;
+    z-index: 99;
+    bottom: 0;
+    transform: translateY(500px);
+    margin-bottom: 0 !important;
+    background-color: transparent;
+}
+
+.footer-timer-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+
+.footer.active {
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+.footer-timer-time {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 100%;
+    text-align: center;
+    color: #fff;
+    display: none;
+}
+
+.footerRedtext{
+    position: absolute;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: #f00;
+    left: 5%;
+    bottom: 103px;
+}
+
+.footer-timer-item:nth-child(2){
+    position: relative;
+}
+
+.footer-timer-item:nth-child(2):after{
+    content: ":";
+    display: block;
+    width: 10px;
+    height: 10px;
+    font-weight: 400;
+    font-size: 32px;
+    letter-spacing: 0;
+    position: absolute;
+    right: 0;
+    bottom: 38px;
+    text-align: center;
+    color: #fff;
+    padding: 0 5px;
+    text-shadow: 0 0px 10px #f00;
+}
+
+.footer-timer-item:nth-child(2):before{
+    content: ":";
+    display: block;
+    width: 10px;
+    height: 10px;
+    font-weight: 400;
+    font-size: 32px;
+    letter-spacing: 0;
+    position: absolute;
+    left: -11px;
+    bottom: 38px;
+    text-align: center;
+    color: #fff;
+    padding: 0 5px;
+    text-shadow: 0 0px 10px #f00;
+}
+
+.footer-timer-value {
+    font-weight: 400;
+    font-size: 32px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #fff;
+    padding: 0 5px;
+    text-shadow: 0 0px 10px #f00;
+}
+
+.footer-timer{
+    margin: 0 7% 24px auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border-radius: 29px;
+    padding: 4px 10px;
+    gap: 3px;
+    background: #7a7a7a54;
+}
+
+.footerButton{
+    width: 90%;
+    box-shadow: inset 0 0 12px 0 #ff8555;
+    background: linear-gradient(172deg, #f8090a 0%, #a90405 100%);
+    border: none;
+    color: #fff;
+}

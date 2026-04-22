@@ -1,19 +1,19 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const timer = document.querySelector('.footer-timer');
-    const values = timer.querySelectorAll('.footer-timer-value');
+    const values = document.querySelectorAll('.footer-timer-value');
 
-    const TOTAL_TIME = 24 * 60 * 60; // 24 години у секундах
+    const TOTAL_TIME = 24 * 60 * 60;
     const STORAGE_KEY = 'timerEndTime';
 
-    // Отримуємо кінець таймера з localStorage або створюємо новий
     let endTime = localStorage.getItem(STORAGE_KEY);
 
     if (!endTime) {
-        endTime = Date.now() + TOTAL_TIME * 1000; // новий відлік
+        endTime = Date.now() + TOTAL_TIME * 1000;
         localStorage.setItem(STORAGE_KEY, endTime);
     } else {
         endTime = parseInt(endTime, 10);
     }
+
+    let interval;
 
     function updateTimer() {
         const now = Date.now();
@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (remaining <= 0) {
             clearInterval(interval);
             localStorage.removeItem(STORAGE_KEY);
+
             values[0].textContent = '00';
             values[1].textContent = '00';
             values[2].textContent = '00';
@@ -38,5 +39,5 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     updateTimer();
-    const interval = setInterval(updateTimer, 1000);
+    interval = setInterval(updateTimer, 1000);
 });
